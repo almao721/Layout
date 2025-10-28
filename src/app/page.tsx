@@ -8,11 +8,12 @@ import Navbar from "./Navbar/page";
 import Kalkulator from "./Chatgptt/page";
 import Port from "./Porto/page";
 import Ujian from "./ujian/page"
+import Telkom from "./Telkom/Page"
 
 export default function page() {
   return (
     <div>
-      <Ujian/>
+      <Port/>
     </div>
   )
 }
